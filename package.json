@@ -7,7 +7,7 @@
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "https://github.com/pinturello/with-react-native-tcp-socket.git"
+    "url": "https://github.com/baudwood/with-react-native-tcp-socket.git"
   },
   "files": [
     "build",
@@ -29,9 +29,9 @@
   ],
   "author": "pinturello (https://github.com/pinturello)",
   "bugs": {
-    "url": "https://github.com/pinturello/with-react-native-tcp-socket/issues"
+    "url": "https://github.com/baudwood/with-react-native-tcp-socket/issues"
   },
-  "homepage": "https://github.com/pinturello/with-react-native-tcp-socket/blob/main/README.md",
+  "homepage": "https://github.com/baudwood/with-react-native-tcp-socket/blob/main/README.md",
   "license": "MIT",
   "dependencies": {
     "semver": "^7.6.3"
