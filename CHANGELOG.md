@@ -1,3 +1,12 @@
+#### 1.1.1 (2026-12-28)
+
+Final release. The plugin code is the same as in 1.1.0.
+
+##### Documentation Changes
+
+*  mark the plugin as deprecated and explain how to remove it
+*  point repository links to baudwood
+
 #### 1.0.0 (2024-09-12)
 
 ##### Chores

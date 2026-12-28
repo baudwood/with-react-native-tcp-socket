@@ -1,7 +1,7 @@
 {
   "name": "with-react-native-tcp-socket",
-  "version": "1.1.0",
-  "description": "Config plugin to auto configure react-native-tcp-socket on Expo prebuild",
+  "version": "1.1.1",
+  "description": "Deprecated: not needed since react-native-tcp-socket 6.3.0. Config plugin to auto configure react-native-tcp-socket on Expo prebuild",
   "main": "build/withReactNativeTcpSocket.js",
   "types": "build/withReactNativeTcpSocket.d.ts",
   "sideEffects": false,
